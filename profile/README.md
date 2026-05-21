@@ -53,12 +53,3 @@
 |---|---|
 | Frontend | [semi-hackathon/FE](https://github.com/semi-hackathon/FE) |
 | Backend | [semi-hackathon/BE](https://github.com/semi-hackathon/BE) |
-
----
-
-## 팀원
-
-| 이름 | 역할 | GitHub |
-|---|---|---|
-| 박상원 | Backend | [@pso0207](https://github.com/pso0207) |
-|  | Frontend | |
